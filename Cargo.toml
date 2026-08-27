@@ -1,0 +1,17 @@
+[package]
+name = "rlp-encoder"
+version = "0.1.0"
+edition = "2021"
+authors = ["dsggies"]
+license = "MIT"
+description = "RLP encoder for nested byte arrays with hex output."
+
+[dependencies]
+
+[lib]
+name = "rlp_encoder"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rlpenc"
+path = "src/main.rs"
